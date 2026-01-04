@@ -1,0 +1,82 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#5ad3c8;
+}
+
+h1{
+    text-align:center;
+    color:#1f2a44;
+    letter-spacing:2px;
+}
+
+/* FORM BOX */
+.form-box{
+    width:380px;
+    margin:30px auto;
+    border:3px solid #6b7cff;
+    padding:20px;
+    background:white;
+}
+
+.form-row{
+    display:flex;
+    border:1px solid #bfc6ff;
+}
+
+.form-row label{
+    width:100px;
+    padding:10px;
+    background:#eef0ff;
+    font-weight:bold;
+    border-right:1px solid #bfc6ff;
+}
+
+.form-row input,
+.form-row select{
+    flex:1;
+    padding:10px;
+    border:none;
+    outline:none;
+}
+
+.gender-box{
+    flex:1;
+    padding:10px;
+}
+
+.save-btn{
+    width:100%;
+    margin-top:15px;
+    padding:10px;
+    background:#5ad3c8;
+    border:none;
+    font-size:16px;
+    cursor:pointer;
+}
+
+/* TABLE */
+table{
+    width:90%;
+    margin:40px auto;
+    border-collapse:collapse;
+    background:white;
+}
+
+th, td{
+    border:1px solid #ccc;
+    padding:10px;
+    text-align:center;
+}
+
+th{
+    background:#eef0ff;
+    font-weight:bold;
+}
+
+.delete-btn{
+    background:#e74c3c;
+    color:white;
+    border:none;
+    padding:5px 12px;
+    cursor:pointer;
+}
